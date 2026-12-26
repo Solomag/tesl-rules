@@ -1,0 +1,54 @@
+Client code read for edition 0.29 (rows CC01-CC12 of the source register)
+
+What was read: Assembly-CSharp.dll, namespace SPTESL, decompiled; static reading only, 25.12.2026.
+Client 2.17.0, Steam copy: SHA-256 begins ab4b71b62a2dcf26. Client 2.17.0, Bethesda.net copy: SHA-256 begins 534bdd4b929ef488.
+Client 2.5.2, Android (Mono build), for comparison.
+The code itself belongs to Bethesda and is not reproduced here. Code of fan mods and dumps of card data were not used as evidence.
+
+CC01 - Client code · stealing into a full lane
+CardActions.ReturnToBoardNewOwner: the flag DontMoveToFullBoard is on by default. If the chosen lane of the new controller is full, the method stops and the creature stays where it was. Only the card itself can choose the other lane, through its insert position (there is a flag UseOtherLaneIfFull). A double card is split first, and each half is moved separately.
+Limit: Which cards name the other lane is not visible in the client: that is card data.
+
+CC02 - Client code · draw from an empty deck
+PlayerActions.DrawOutOfCardsCard (in 2.5.2 the same logic without a method of its own) is carried out once for each draw that has no card. The threshold is the number of remaining runes times the health of a rune. Health is lowered to the threshold if it is above it; if it is below, it does not change. Then one rune is lost. With no runes the threshold is 0. The method does not distinguish what caused the draw. A draw action has a switch IgnoreDeckingRule; if it is on, the method is not called.
+Limit: Whether any card has this switch on is not visible in the client. What The Mechanical Heart does after that does not follow from the code.
+
+CC03 - Client code · the condition of Slay
+CardActions.Damage: Slay is checked at the moment of the damage. The damaged creature must be dying and it must be the turn of the controller of the card with Slay (or the flag SlayOnBothTurns is set). The method does not ask whether the card with Slay is still alive. The condition “this is another card” and the flag SlayOnBothTurns exist in 2.17.0 and not in 2.5.2.
+Limit: The method HasBoardRequirement, which could require presence in play, is not called by anything in the client; whether the server calls it is unknown.
+
+CC04 - Client code · who cannot be given Cover
+Adding Cover is not carried out if the creature has Guard or is immune to Cover. Charge is not checked.
+Limit: This is the check when Cover is given. How the Shadow Lane itself gives Cover is lane data.
+
+CC05 - Client code · concession and the end of the game
+Simulation.OnInterrupt: a concession marks the game as conceded at once and calls EndGame with this player as the loser. Protection from losing (BlockMatchEnd) is not checked here; it is checked by the effects “lose the game” and “win the game”. EndGame has an outcome without a winner.
+Limit: Who calls the outcome without a winner, and when, is not visible in the client.
+
+CC06 - Client code · health when a bonus is lost
+ServerCard.RecalculateEnchantments: if maximum health has become smaller, current health is cut down to the new maximum only when it is above it. If the maximum has grown, the missing health stays the same. The method is common to Silence and to any other loss or gain of a bonus.
+Limit: Agrees with the players’ accounts E64, E170 and E249.
+
+CC07 - Client code · the limit of 999
+Power, maximum health and cost of a card are cut to 999 when they are recalculated. Current health of a creature and of a player also does not rise above 999 when it changes. A player’s health has no lower limit, a creature’s health has the lower limit 0. A player’s magicka is limited only from below by zero and is stored as a signed 32-bit integer. Other values of a card, such as Rally, are not cut there.
+Limit: Does not concern the client before 2.0. The account of a power above a billion (H88) is from December 2018, before version 2.5.2.
+
+CC08 - Client code · the order of triggers
+TriggerContext has a comparison of triggers: first the place in the ladder TriggerSortOrder, then the flag AreaEffect, for one card the number of its ability, for different cards the attribute, cost, name and order of play. This comparison does not look at whose turn it is. Abilities with the flag AfterRuneBreaks go into a separate queue named After. There is no prompt in which a player would choose the order.
+Limit: The code that calls this comparison and works through the queues is cut out of the client, so its use is not seen. The place of each card in the ladder is card data, which the client does not contain, so the order of a particular pair does not follow from this. The last tie-break differs slightly between 2.5.2 and 2.17.0.
+
+CC09 - Client code · the order inside one instance of damage
+CardActions.Damage for one target: Ward absorbs the whole hit; Lethal works only if damage went through; then come Slay, Pilfer, the excess of Breakthrough and Drain. The excess is counted for any card with Breakthrough that damaged an enemy creature, not only on an attack. In combat it is on for the attacker and off for the defender. Slay and Drain need the turn of their controller.
+Limit: For which cards the excess is on or off is card data.
+
+CC10 - Client code · return of a stolen creature
+CardActions.ReturnToHand puts the card into the hand of the player who owns it now (OwnerNetId). A steal changes this owner.
+Limit: This method does not read any separate field for the original owner.
+
+CC11 - Client code · a full hand
+A card drawn with a full hand is moved to the discard pile.
+Limit: Agrees with the support article N04.
+
+CC12 - Client code · what Silence removes
+ServerCard.Silence: abilities, items, links and ordinary changes of values are removed; auras of other cards stay. Changes stored as permanent (PermanentEnchantments) stay if they change cost, power or maximum health; permanent ones that grant an ability, an aura or another change are removed. The same in 2.5.2 and 2.17.0.
+Limit: Which card effects store a change as permanent is not visible in the client: that is card data.

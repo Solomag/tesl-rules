@@ -1,0 +1,520 @@
+# The Elder Scrolls: Legends, original client: extract of the English localization file (en_us).
+# Taken from an installed client; file data of 26.01.2022; sha256 of the copy used (0.19-en/glossary_raw/en_us.txt) 34a38a2f404da61dc48f95bc70e66db3383f00ac6f9f0b18670f390c414fb2ec.
+# 515 of 15645 strings: game result, timer, prompts, refusals, game terms, lanes, glossary. Format: key = text.
+# Client text, not an observation of behavior. Used by sources E33, E34 and E35 of edition 0.26.
+
+Glossary.Activate.Description = Supports with <b>Activate</b> abilities may be used once per turn. Most of these have a limited number of uses.
+Glossary.Activate.Name = Activate
+Glossary.Agility.Description = <b>Agility</b> outmaneuvers its foes with nimbleness and speed. It can move creatures between lanes and into cover, prey upon wounded enemies, and make extra attacks. Agility also uses curses and poison to kill creatures with a single hit, and some of its creatures benefit from direct attacks on your opponent.
+Glossary.Agility.Name = Agility
+Glossary.Animal.Description = <b>Animal</b> includes the creature types of Beast, Fish, Mammoth, Mudcrab, Netch, Reptile, Skeever, Spider, and Wolf.
+Glossary.Animal.Name = Animal
+Glossary.ArenaRanks.Description = Ranks in Solo and Versus Arena, from lowest to highest: Pit Dog (9), Brawler (8), Bloodletter (7), Myrmidon (6), Warrior (5), Gladiator (4), Hero (3), Champion (2), and Grand Champion (1).
+Glossary.ArenaRanks.Name = Arena Ranks
+Glossary.Assemble.Description = When you play a creature with <b>Assemble</b>, choose a bonus effect for it. Each effect chosen affects all your Factotums in your hand and deck.
+Glossary.Assemble.Name = Assemble
+Glossary.Attribute.Description = Every card has one, two, or three Attributes that are used in building decks.
+Glossary.Attribute.Name = Attribute
+Glossary.Attribute.Term.Description = The game has five <b>attributes,</b> each with its own strengths and strategies. Most cards have one or two of these attributes, and when you build a deck, you can use up to two of them. The five attributes are Agility, Endurance, Intelligence, Strength, and Willpower.
+Glossary.Attributes.Description = The game has five <b>attributes</b>, each with its own strengths and strategies. Cards and decks can have up to three of these attributes (and also Neutral cards). The five attributes are Agility, Endurance, Intelligence, Strength, and Willpower.
+Glossary.Attributes.Name = Attributes
+Glossary.Banish.Description = <b>Banished</b> cards are removed from the game.
+Glossary.Banish.Name = Banish
+Glossary.Battle.Description = When you or your creature <b>Battles,</b> choose an enemy creature. Each deals damage equal to its power to the other.
+Glossary.Battle.Name = Battle
+Glossary.BattleRanks.Description = Ranks in Ranked mode, from lowest to highest: The Ritual (12), The Lover (11), The Lord (10), The Mage (9), The Shadow (8), The Steed (7), The Apprentice (6), The Warrior (5), The Lady (4), The Tower (3), The Atronach (2), The Thief (1), and Legend.
+Glossary.BattleRanks.Name = Match Ranks
+Glossary.BeastForm.Description = When an enemy rune is destroyed, all friendly creatures with <b>Beast Form</b> change into Werewolves.
+Glossary.BeastForm.Name = Beast Form
+Glossary.BeastForm.description = When an enemy rune is destroyed, all friendly creatures with <b>Beast Form</b> change into Werewolves.
+Glossary.Betray.Description = After you play an action with <b>Betray</b>, you may sacrifice a creature to play that action again.
+Glossary.Betray.Name = Betray
+Glossary.Breakthrough.Description = When you deal enough damage with <b>Breakthrough</b> to destroy an enemy creature, any excess damage is dealt to your opponent. (Does not apply when defending.)
+Glossary.Breakthrough.Name = Breakthrough
+Glossary.CardAnatomy.Name = Card Anatomy
+Glossary.CardCreation.Name = Card Creation
+Glossary.CardType.Description = The card types in The Elder Scrolls: Legends are Action, Creature, Item, and Support. Creatures have individual types of their own, such as Wood Elf, Orc, and Daedra.
+Glossary.CardType.Name = Card Type/Creature Type
+Glossary.Change.Description = When a creature <b>Changes</b> into another creature, it keeps its damage, items, and modifications.
+Glossary.Change.Name = Change
+Glossary.Charge.Description = Most creatures must wait a turn before they can attack. Creatures with <b>Charge</b> can attack the turn they are played.
+Glossary.Charge.Name = Charge
+Glossary.Consume.Description = Remove a card in your discard pile from the game.
+Glossary.Consume.Name = Consume
+Glossary.Copy.Description = When an effect creates a <b>copy</b> of a card, that copy has none of the stat mods or added <b>Keywords</b> of the original.
+Glossary.Copy.Name = Copy
+Glossary.Cost.Description = This indicates how much magicka you need to summon this card.
+Glossary.Cost.Name = Cost
+Glossary.Cover.Description = A creature with <b>Cover</b> can't be attacked for one turn (but it can still be targeted by actions and abilities). Creatures with <b>Guard</b> can't gain Cover. When a creature with Cover attacks, it loses Cover.
+Glossary.Cover.Name = Cover
+Glossary.Double.Description = A <b>Double Card</b> is two cards in one. When you draw a Double card, it splits into two cards. You can then use those cards independently of each other. <b>Double Cards</b> are added to your deck with a cost equal to the cost of both cards combined.
+Glossary.Double.Name = Double Cards
+Glossary.Drain.Description = When a card with <b>Drain</b> deals damage on your turn, you also gain that much health.
+Glossary.Drain.Name = Drain
+Glossary.Empower.Description = When your opponent takes damage, actions with Empower increase in effect for the turn.
+Glossary.Empower.Name = Empower
+Glossary.Endurance.Description = <b>Endurance</b> overwhelms the enemy with sheer size and staying power. Its creatures often have high health, and it has many ways to heal them. Creatures with Endurance can also drain life from others, or add to your maximum magicka.
+Glossary.Endurance.Name = Endurance
+Glossary.Equip.Description = When you play an item, a creature <b>equips</b> that item. The wielder of an item gains its stat bonuses and <b>Keywords</b>.
+Glossary.Equip.Name = Equip
+Glossary.Exalt.Description = When you play a card with <b>Exalt</b>, you may pay its Exalt cost for a bonus effect. A card whose Exalt ability has been triggered is called Exalted.
+Glossary.Exalt.Name = Exalt
+Glossary.Expertise.Description = At the end of your turn, if you played an action, item, or support this turn, a bonus effect is triggered.
+Glossary.Expertise.Name = Expertise
+Glossary.FieldLane.Description = The left lane is normally the Field Lane. Creatures summoned here are immediately vulnerable to enemy attacks.
+Glossary.FieldLane.Name = Field Lane
+Glossary.GameTerms.Description = The following are abilities that creatures can have in the game:
+Glossary.GameTerms.Name = Game Terms
+Glossary.Guard.Description = Enemy creatures with <b>Guard</b> must be attacked and destroyed before your creatures in the same lane can attack your opponent.
+Glossary.Guard.Name = Guard
+Glossary.HandSize.Description = You can have no more than ten cards in your hand. However, a Prophecy card not played can increase your <b>hand size</b> above ten.
+Glossary.HandSize.Name = Hand Size
+Glossary.Heal.Description = When a creature is <b>healed</b>, restore it to full health.
+Glossary.Heal.Name = Heal
+Glossary.Health.Description = Creatures have health. This number indicates the amount of damage this creature can take before it is destroyed.
+Glossary.Health.Name = Health
+Glossary.Inspire.description = When your creature with <b>Inspire</b> attacks, give a random creature in your hand <nobr>+1/+1</nobr>.
+Glossary.Inspire.name = Inspire
+Glossary.Intelligence.Description = <b>​​Intelligence</b> relies on trickery and magic to defeat its foes. Its creatures can deflect damage and give you advantages even when they die. Intelligence inflicts damage outside of battle, prevents enemies from attacking, and extracts added benefits from spells.
+Glossary.Intelligence.Name = Intelligence
+Glossary.Invade.Description = Upgrade your highest level Oblivion Gate. If you don't have one, summon one in the right lane.
+Glossary.Invade.Name = Invade
+Glossary.Keyword.Description = Some cards reference special types of abilities called <b>Keywords</b>. These include <b>Breakthrough</b>, <b>Charge</b>, <b>Drain</b>, <b>Guard</b>, <b>Lethal</b>, <b>Regenerate</b>, <b>Rally</b>, and <b>Ward</b>.
+Glossary.Keyword.Name = Keyword
+Glossary.LaneRules.Description = Traditionally, games have two four-wide lanes: the Field Lane and the Shadow Lane.
+Glossary.LaneRules.Name = Lane Rules
+Glossary.LastGasp.Description = When a card with <b>Last Gasp</b> is destroyed, a bonus effect is triggered.
+Glossary.LastGasp.Name = Last Gasp
+Glossary.Legend.Description = A unique legendary creature.
+Glossary.Legend.Name = Legend
+Glossary.Lethal.Description = Creatures with <b>Lethal</b> destroy any creature they damage through combat or other abilities.
+Glossary.Lethal.Name = Lethal
+Glossary.Magicka.Description = You spend <b>magicka</b> to pay the costs of your cards. Your max magicka increases by one each turn. Leftover magicka doesn't carry over from turn to turn. Some cards add to your max magicka.
+Glossary.Magicka.Name = Magicka
+Glossary.Mobilize.Description = You can play an item with Mobilize to an empty lane. When you do, summon a 1/1 Recruit and equip the item to it.
+Glossary.Mobilize.Name = Mobilize
+Glossary.MoreHelp.Name = More Help
+Glossary.Move.Description = When a creature <b>moves,</b> it's taken from the lane it occupies and placed into the other lane.
+Glossary.Move.Name = Move
+Glossary.Name.Description = The name of the card.
+Glossary.Name.Name = Name
+Glossary.Neutral.Description = Cards without attributes are <b>Neutral</b>, and they can be played in any deck.
+Glossary.Neutral.Name = Neutral
+Glossary.OtherLanes.Description = You may find special lane rules that change the game in other ways. Discover them in game modes like Story, Solo Arena, or Chaos Arena. Check the lane icon to review its rules.
+Glossary.OtherLanes.Name = Special Lanes
+Glossary.Pilfer.Description = When your creature with <b>Pilfer</b> deals damage to your opponent, a bonus effect is triggered.
+Glossary.Pilfer.Name = Pilfer
+Glossary.Plot.Description = When you play a card with a <b>Plot</b> ability and you have previously played another card on the same turn, a bonus effect is triggered.
+Glossary.Plot.Name = Plot
+Glossary.Power.Description = Creatures have power. This number indicates the amount of damage this creature will deal in combat.
+Glossary.Power.Name = Power
+Glossary.PremiumMode.Description = Premium Cards are alternate versions that have special image treatments. When Premium Mode is selected in your Collection, they appear in a separate stack, after any regular copies of the same card.
+Glossary.PremiumMode.Name = Premium Mode
+Glossary.Prophecy.Description = When your rune is destroyed and you draw a card with <b>Prophecy,</b> you can play that card for free. Otherwise, put it into your hand.
+Glossary.Prophecy.Name = Prophecy
+Glossary.Rally.Description = When your creature with <b>Rally</b> attacks, give a random creature in your hand <nobr>+1/+1</nobr>.
+Glossary.Rally.Name = Rally
+Glossary.Rarity.Description = This symbol tells you the rarity of the card. The four rarities are Common, Rare, Epic, and Legendary.
+Glossary.Rarity.Name = Rarity
+Glossary.Regenerate.Description = A creature with <b>Regenerate</b> fully heals at the start of your turn.
+Glossary.Regenerate.Name = Regenerate
+Glossary.Replace.Description = <b>Replacing</b> a creature removes it from the game, and a new creature is summoned in its place. The new creature triggers its own summon abilities, but other cards don't respond to its summon.
+Glossary.Replace.Name = Replace
+Glossary.Rune.Description = Each time a player takes five damage, one of their five <b>runes</b> is destroyed, and that player draws a card. If that card has <b>Prophecy</b>, it may be played for free.
+Glossary.Rune.Name = Rune
+Glossary.Sacrifice.Description = Destroy one of your cards. You can't <b>sacrifice</b> an opponent's card. Sometimes, your card sacrifices itself.
+Glossary.Sacrifice.Name = Sacrifice
+Glossary.Shackle.Description = A <b>Shackled</b> creature can't attack. Creatures become unshackled at the end of a turn during which they missed an attack.
+Glossary.Shackle.Name = Shackle
+Glossary.ShadowLane.Description = The right lane is normally the Shadow lane. Creatures summoned here receive Cover, which prevents enemy creatures from attacking them for one turn.
+Glossary.ShadowLane.Name = Shadow Lane
+Glossary.Shout.Description = When you play a <b>Shout</b>, all your other copies are upgraded.
+Glossary.Shout.Name = Shout
+Glossary.Silence.Description = <b>Silencing</b> a creature destroys its items, stat mods, and abilities, including <b>Keywords</b> and <b>Cover</b>.
+Glossary.Silence.Name = Silence
+Glossary.Slay.Description = When your creature with <b>Slay</b> destroys another creature on your turn, a bonus effect is triggered.
+Glossary.Slay.Name = Slay
+Glossary.SoulGems.Description = Soul Gems can be earned or created by <b>Soul Trapping</b> cards you don't want. Soul Gems can then be used to create a card, known as <b>Soul Summoning</b>.
+Glossary.SoulGems.Name = Soul Gems
+Glossary.SoulSight.Description = Use this to see cards in your Collection that you don't own yet. Select a card you have 0 copies of to open Card Info and see how you can Soul Summon a copy.
+Glossary.SoulSight.Name = Soul Sight
+Glossary.SoulSummon.Description = Spend your Soul Gems to Soul Summon new cards. Create more copies of cards you own or add cards you have 0 copies of to your Collection.
+Glossary.SoulSummon.Name = Soul Summon
+Glossary.SoulSummoning.Description = When you Soul Summon a card, you spend Soul Gems to create it and add it to your collection.
+Glossary.SoulSummoning.Name = Soul Summoning
+Glossary.SoulTrap.Description = Select an owned card in your Collection to open Card Info, where you can Soul Trap that card and turn it into Soul Gems.
+Glossary.SoulTrap.Name = Soul Trap
+Glossary.SoulTrapExtras.Description = Decks are limited to three copies of each card (or one of each Unique). Select this icon in your Collection to Soul Trap your extra cards into Soul Gems.
+Glossary.SoulTrapExtras.Name = Extra Cards
+Glossary.SoulTrapping.Description = Soul Trapping a card converts it into Soul Gems.
+Glossary.SoulTrapping.Name = Soul Trapping
+Glossary.Steal.Description = When you <b>steal</b> your opponent's card in play, it moves to your side of the same lane. Stealing a card from your opponent's deck puts it into your hand. When your opponent's card that you have stolen is destroyed, it is put into your discard pile.
+Glossary.Steal.Name = Steal
+Glossary.Strength.Description = <b>Strength</b> overpowers its enemies with brute force. Its creatures often have higher power than health, and many can attack on the turn they're played. Strength has many powerful items for your creatures, and damage from Strength attacks can sometimes spill over to your opponent.
+Glossary.Strength.Name = Strength
+Glossary.Summon.Description = When cards with <b>Summon</b> abilities are played, a bonus effect is triggered.
+Glossary.Summon.Name = Summon
+Glossary.Target.Description = When an effect drags an arrow to an object, that object is the <b>target</b> of that effect.
+Glossary.Target.Name = Target
+Glossary.TextBox.Description = For Actions, this indicates the effects that will happen when the card is played. For Creatures, Items, and Supports, it also tells you about any ongoing abilities the card has.
+Glossary.TextBox.Name = Text Box
+Glossary.Transform.Description = When a creature <b>Transforms</b>, it's replaced by a new creature that plays its <b>Summon</b> abilities.
+Glossary.Transform.Name = Transform
+Glossary.TreasureHunt.Description = Each creature with <b>Treasure Hunt</b> has a list of things it's looking for. While a treasure hunter is in play, it checks every card you draw on your turn to see if it's on the list. Once you've drawn all of those cards, you receive the listed effect. The cards do not need to be drawn in the same turn. The effect only happens once.
+Glossary.TreasureHunt.Name = Treasure Hunt
+Glossary.Undead.Description = <b>Undead</b> includes the creature types of Mummy, Skeleton, Spirit, and Vampire.
+Glossary.Undead.Name = Undead
+Glossary.UniqueGem.Description = Your deck can only play one copy of a card that has a unique gem.
+Glossary.UniqueGem.Name = Unique Gem
+Glossary.Unsummon.Description = Take a card from play and put it into its owner's hand.
+Glossary.Unsummon.Name = Unsummon
+Glossary.Veteran.Description = After this creature first attacks and survives, a bonus effect is triggered.
+Glossary.Veteran.Name = Veteran
+Glossary.Ward.Description = The first time a creature with a <b>Ward</b> takes damage, that damage is prevented and the Ward is destroyed.
+Glossary.Ward.Name = Ward
+Glossary.WaxWane.Description = When cards with <b>Wax and Wane</b> are played, a bonus effect is triggered. At the end of your turn, which bonus effect switches between Wax and Wane.
+Glossary.WaxWane.Name = Wax and Wane
+Glossary.Willpower.Description = <b>Willpower</b> runs over its foes with strength of numbers. It can quickly field a swarm of smaller creatures, then build their power and health into a greater threat. Willpower can protect you not only with its many guards, but with powerful spells to obliterate your opponent's forces.
+Glossary.Willpower.Name = Willpower
+Glossary.Wounded.Description = A <b>Wounded</b> creature is one that has been damaged or had its health lowered by a debuff.
+Glossary.Wounded.Name = Wounded
+Glossary.frenzy.Description = A <b>Frenzy</b> creature must attack during its turn, or be destroyed at the end of that turn.
+Glossary.frenzy.Name = Frenzy
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.AltarofSilence.text = <size=28><b>Altar of Silence</b></size><br>When a player <b>Silences</b> a creature, that player summons a <nobr>1/1</nobr> Skeleton here and gives it <b>Guard.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Armor.text = <size=28><b>Armor Lane</b></size><br>When a creature is summoned here, double its health.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Armory.text = <size=28><b>Armory</b></size><br>When you summon a creature here, a random friendly creature here gets <nobr>+1/+1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.BallistaTower.text = <size=28><b>Ballista Tower</b></size><br>At the start of your turn, if you have the most creatures here, deal 2 damage to the opponent.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Barracks.text = <size=28><b>Barracks</b></size><br>When you summon a creature here with 4 or more power, draw a card.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Blitz.text = <size=28><b>Blitz</b></size><br>All creatures here lose <b>Guard.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Campfire.text = <size=28><b>Campfire</b></size><br>When you summon a creature here, friendly creatures here gain its keywords.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.ChampionsArena.text = <size=28><b>Champion's Arena</b></size><br>The first creature here you attack with each turn can attack an additional time.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.CoverLane.FieldLane.text = <size=28><b>Shadow lane</b></size><br>Creatures played or moved here can't be attacked for one turn.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.CoverLane.ShadowLane.text = <size=28><b>Shadow lane</b></size><br>Creatures played or moved here can't be attacked for one turn.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.CrowdedBattlefield.FieldLane.text = <size=28><b>Mage Tower</b></size><br>When you play an action, summon a random creature in this lane with the same cost.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.CrowdedBattlefield.text = <size=28><b>Graveyard</b></size><br>When a creature other than Rotting Draugr in this lane is destroyed, summon a <nobr>1/1</nobr> Rotting Draugr.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.CrwodedBattlefield.ShadowLane.text = <size=28><b>Mage Tower</b></size><br>When you play an action, summon a random creature in this lane with the same cost.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.DenseForest.FieldLane.text = <size=28><b>Dense Forest<b></size><br>When a non-Guard in this lane is dealt damage, that creature gains <b>Cover.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.DenseForest.ShadowLane.text = <size=28><b>Dense Forest</b></size><br>When a non-Guard in this lane is dealt damage, that creature gains <b>Cover.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Docks.text = <size=28><b>Dock Lane</b></size><br>After a creature is attacked here, it falls into the water.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Eclipse.text = <size=28><b>Eclipse Lane</b></size><br>When a creature is summoned here, trigger its <b><color=E9E0CD>Last Gasp</color></b>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.FieldLane.FieldLane.text = <size=28><b>Field Lane</b></size><br>No special rules for this lane.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.FieldLane.ShadowLane.text = <size=28><b>Field Lane</b></size><br>No special rules for this lane.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.FlankingLane.text = <size=28><b>Flanking Lane</b></size><br>When a creature is summoned here, give friendly creatures in the other lane <nobr>+1/+0</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Fortifications.text = <size=28><b>Fortifications</b></size><br><b>Guards</b> here have <nobr>+1/+1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Fountain.FieldLane.text = <size=28><b>Fountain</b></size><br>Creatures with 2 power or less summoned here gain a <b>Ward.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Fountain.ShadowLane.text = <size=28><b>Fountain</b></size><br>Creatures with 2 power or less summoned here gain a <b>Ward.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Fountain.text = <size=28><b>Fountain</b></size><br>Creatures with 2 power or less summoned here gain a <b>Ward.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Graveyard.text = <size=28><b>Graveyard</b></size><br>When a creature other than Rotting Draugr in this lane is destroyed, summon a <nobr>1/1</nobr> Rotting Draugr.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.HallOfMirrors.text = <size=28><b>Hall of Mirrors</b></size><br>If there are no friendly creatures here when you summon one, copy it.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.HighlyCharged.FieldLane.text = <size=28><b>Mage Tower</b></size><br>When you play an action, summon a random creature in this lane with the same cost.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.HighlyCharged.ShadowLane.text = <size=28><b>Mage Tower</b></size><br>When you play an action, summon a random creature in this lane with the same cost.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.InnerFire.text = <size=28><b>Inner Fire</b></size><br>When a creature here dies, draw a random action with that creature's cost.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Jail.text = <size=28><b>Jail Lane</b></size><br>Creatures can't be summoned here, except by card abilities.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.KillingField.FieldLane.text = <size=28><b>Killing Field</b></size><br>Creatures in this lane have <nobr>+1/+0</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.KillingField.ShadowLane.text = <size=28><b>Killing Field</b></size><br>Creatures in this lane have <nobr>+1/+0</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.KillingField.text = <size=28><b>Killing Field</b></size><br>Creatures here have <nobr>+1/+0</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.KingOfTheHill.text = <size=28><b>King of the Hill</b></size><br>Whenever a creature with cost 5 or greater is summoned here, give it <b>Guard</b>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Library.FieldLane.text = <size=28><b>Library</b></size><br>When you have a creature in this lane, actions cost 1 less.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Library.ShadowLane.text = <size=28><b>Library</b></size><br>When you have a creature in this lane, actions cost 1 less.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Library.text = <size=28><b>Library</b></size><br>While you have a creature here, actions cost 1 less.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.LiquidCourage.text = <size=28><b>Liquid Courage Lane</b></size><br>When a creature here takes damage, it gains <nobr>+2/+0</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Lucky.text = <size=28><b>Lucky</b></size><br>Creatures summoned here gain a random keyword.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.MageTower.text = <size=28><b>Mage Tower</b></size><br>When you play an action, summon a random creature in this lane with the same cost.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.MasqueradeBall.text = <size=28><b>Masquerade Ball Lane</b></size><br>When a creature moves into this lane, give it <nobr>+1/+1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.MineDepths.text = <size=28><b>Mine Depths</b></size><br>Creatures can't be summoned here, except by card abilities. Each turn, a player gains 1 magicka for each creature they have here.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.MoonsMadness.FieldLane.text = <size=28><b>Moons Madness</b></size><br>Khajiit in this lane have <b>Charge.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.MoonsMadness.ShadowLane.text = <size=28><b>Moons Madness</b></size><br>Khajiit in this lane have <b>Charge.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Plunder.FieldLane.text = <size=28><b>Plunder</b></size><br>When a creature is summoned in this lane, put a random item on it.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Plunder.ShadowLane.text = <size=28><b>Plunder</b></size><br>When a creature is summoned in this lane, put a random item on it.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Plunder.text = <size=28><b>Plunder</b></size><br>When a creature is summoned here, attach a random item to it.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Reanimation.text = <size=28><b>Reanimation Lane</b></size><br>When a non-<b>Reanimated</b> creature in this lane dies for the first time, return it to play as a <nobr>1/1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Renewal.FieldLane.text = <size=28><b>Renewal</b></size><br>Creatures in this lane have <b>Regenerate</b> (Heals at the start of your turn).
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Renewal.ShadowLane.text = <size=28><b>Renewal</b></size><br>Creatures in this lane have <b>Regenerate</b> (Heals at the start of your turn).
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Renewal.text = <size=28><b>Renewal</b></size><br>Creatures here have <b>Regenerate.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Sewer.text = <size=28><b>Sewer Lane</b></size><br>Creatures with more than 2 health can't be summoned here.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Siege.FieldLane.text = <size=28><b>Siege</b></size><br>Creatures in this lane have <b>Breakthrough.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Siege.ShadowLane.text = <size=28><b>Siege</b></size><br>Creatures in this lane have <b>Breakthrough.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Siege.text = <size=28><b>Siege</b></size><br>Creatures here have <b>Breakthrough.</b>
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.SolemnPath.text = <size=28><b>Lucky</b></size><br>Creatures summoned here gain a random keyword.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Surplus.text = <size=28><b>Surplus</b></size><br>When you summon a creature here, reduce the cost of a random card in your hand by 1.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Temple.text = <size=28><b>Temple</b></size><br>When you summon a creature here, gain 1 health.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Torment.text = <size=28><b>Torment Lane</b></size><br>When a creature is summoned here, deal 1 damage to it.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.TowerStaircase.FieldLane.text = <size=28><b>Tower Staircase</b></size><br>When a player summons a creature in this lane, it gains <b>Guard</b> and other friendly creatures here lose Guard.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.TowerStaircase.ShadowLane.text = <size=28><b>Tower Staircase</b></size><br>When a player summons a creature in this lane, it gains <b>Guard</b> and other friendly creatures here lose Guard.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.TrainingGrounds.text = <size=28><b>Fortifications</b></size><br><b>Guards</b> here have <nobr>+1/+1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.UnhallowedGround.FieldLane.text = <size=28><b>Unhallowed Ground</b></size><br>When an Undead is summoned in this lane, give it <nobr>+1/+1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.UnhallowedGround.ShadowLane.text = <size=28><b>Unhallowed Ground</b></size><br>When an Undead is summoned in this lane, give it <nobr>+1/+1</nobr>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Venom.text = <size=28><b>Venom Lane</b></size><br>Creatures in this lane have <b><color=E9E0CD>Lethal</color></b>.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Warzone.text = <size=28><b>Warzone</b></size><br>When you summon a creature here, deal 1 damage to your opponent.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Water.text = <size=28><b>Water Lane</b></size><br>When a creature enters this lane, <b>Shackle</b> it.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Windy.text = <size=28><b>Windy</b></size><br>At the end of your opponent's turn, a random creature switches lanes.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.WispmothersBlessing.text = <size=28><b>Wispmother's Blessing</b></size><br>When you summon a unit that costs 2 or less to this lane, summon a copy of it in the other lane.
+com.direwolfdigital.hydra.data.draft.scenariomodifiers.Zoo.text = <size=28><b>Zoo</b></size><br>When you summon a creature here, transform it into a random Animal.
+com.direwolfdigital.hydra.data.solitaireGames.set1.Graveyard.FieldLane.text = <size=28><b>Graveyard</b></size><br>When a creature other than Rotting Draugr in this lane is destroyed, summon a <nobr>1/1</nobr> Rotting Draugr.
+com.direwolfdigital.hydra.data.solitaireGames.set1.IceWraith.FieldLane.text = <size=28><b>Windy Lane</b></size><br>At the start of your turn, a random creature switches lanes.
+com.direwolfdigital.hydra.data.solitairegames.Set1.Plunder.FieldLane.text = <size=28><b>Plunder</b></size><br>When a creature is summoned in this lane, put a random item on it.
+com.direwolfdigital.hydra.gameover.DrawText = The game ended in a draw.
+com.direwolfdigital.hydra.gameover.DrawTitle = DRAW
+com.direwolfdigital.hydra.gameover.LoseText = You lost the match.
+com.direwolfdigital.hydra.gameover.LoseText.Cheat = You cheated and lost the match.
+com.direwolfdigital.hydra.gameover.LoseText.Dead = You have been defeated by {0}.
+com.direwolfdigital.hydra.gameover.LoseText.ForcedEnd = 
+com.direwolfdigital.hydra.gameover.LoseText.OutOfCards = You have run out of cards in your deck and lost the match.
+com.direwolfdigital.hydra.gameover.LoseText.ServerCrash = 
+com.direwolfdigital.hydra.gameover.LoseText.TimedOut = You have run out of time and lost the match.
+com.direwolfdigital.hydra.gameover.LoseTitle = DEFEAT
+com.direwolfdigital.hydra.gameover.WinText = Congratulations, you are victorious!
+com.direwolfdigital.hydra.gameover.WinTitle = VICTORY
+com.direwolfdigital.hydra.rules.entities.LaneEntity.FieldLane.text = <size=28><b>Field Lane</b></size><br>No special rules for this lane.
+com.direwolfdigital.hydra.rules.entities.LaneEntity.IceWraith.text = <size=28><b>Windy Lane</b></size><br>At the start of your turn, a random creature switches lanes.
+com.direwolfdigital.hydra.rules.entities.LaneEntity.ShadowLane.text = <size=28><b>Shadow Lane</b></size><br>Creatures entering this lane gain <b>Cover</b> and can't be attacked for one turn.
+concedeMatch.confirm.message = Are you sure you want to surrender and exit the match?
+concedeMatch.confirm.title = CONCEDE
+gameterm.Abomination = Abomination
+gameterm.Activate = Activate
+gameterm.Activate.Description = Use once per turn.
+gameterm.Alit = Alit
+gameterm.AllenaBenoch.Description = Allena Benoch's summon ability has <b>Lethal</b>
+gameterm.AllenaBenoch.Title = Lethal Arrows
+gameterm.Altmer = Altmer
+gameterm.Animal = Animal
+gameterm.Animal.description = Beast, Fish, Mammoth, Mudcrab, Netch, Reptile, Skeever, Spider, and Wolf.
+gameterm.Animated_Item = Animated Item
+gameterm.Argonian = Argonian
+gameterm.Artifact = Artifact
+gameterm.AshCreature = Ash Creature
+gameterm.Assemble = Assemble
+gameterm.Assemble.Description = Choose a bonus to give to this creature and all Factotums in your hand and deck.
+gameterm.Atronach = Atronach
+gameterm.Automaton = Automaton
+gameterm.Ayelid = Ayleid
+gameterm.Baliwog = Baliwog
+gameterm.Banish = Banish
+gameterm.Banish.Description = Remove from the game.
+gameterm.Battle = Battle
+gameterm.Battle.Description = Each deals damage equal to its power to the other.
+gameterm.Beast = Beast
+gameterm.BeastForm = Beast Form
+gameterm.BeastForm.Description = Changes into a Werewolf when an enemy rune is destroyed.
+gameterm.Betray = Betray
+gameterm.Betray.chooseCreature = Sacrifice a creature to copy [var:10140,].
+gameterm.Betray.description = After you play this action, you may sacrifice a creature to play it again.
+gameterm.Blessing = Blessing
+gameterm.Bosmer = Bosmer
+gameterm.Breakthrough = Breakthrough
+gameterm.Breakthrough.Description = Excess damage is dealt to the opponent.
+gameterm.Breton = Breton
+gameterm.CantBeShackled.Applied = Can't Be Shackled
+gameterm.CantBeShackled.Applied.Description = This creature can't be shackled.
+gameterm.CantBeSilenced.Applied = Can't Be Silenced
+gameterm.CantBeSilenced.Applied.Description = This creature can't be silenced.
+gameterm.Centaur = Centaur
+gameterm.Charge = Charge
+gameterm.Charge.Description = Can attack the turn it's played.
+gameterm.Chaurus = Chaurus
+gameterm.Construct = Construct
+gameterm.Cover = Cover
+gameterm.Cover.Description = Creatures with cover can't be attacked for one turn.
+gameterm.Created = Created
+gameterm.Created.Description = A card that's put into your hand that's not from your deck.
+gameterm.Curse = Curse
+gameterm.Daedra = Daedra
+gameterm.DarkElf = Dark Elf
+gameterm.Defense = Defense
+gameterm.Double = Double
+gameterm.Double.Description = When you draw this, it splits into two cards. You can then play both cards.
+gameterm.Dragon = Dragon
+gameterm.DragonPriest = Dragon Priest
+gameterm.Drain = Drain
+gameterm.Drain.Description = When this deals damage on your turn, you gain that much health.
+gameterm.Dreugh = Dreugh
+gameterm.Dunmer = Dunmer
+gameterm.Dwemer = Dwemer
+gameterm.Elytra = Elytra
+gameterm.Enchantment = Enchantment
+gameterm.Exalt = Exalt
+gameterm.Exalt.description = Pay the cost for a bonus effect.
+gameterm.Fabricant = Fabricant
+gameterm.Factotum = Factotum
+gameterm.Falmer = Falmer
+gameterm.Fish = Fish
+gameterm.Gargoyle = Gargoyle
+gameterm.Giant = Giant
+gameterm.Gnarl = Gnarl
+gameterm.Goblin = Goblin
+gameterm.God = God
+gameterm.Grummite = Grummite
+gameterm.Guard = Guard
+gameterm.Guard.Description = Enemies must attack this.
+gameterm.Hagraven = Hagraven
+gameterm.Harpy = Harpy
+gameterm.HighElf = High Elf
+gameterm.ImmuneToLose.applied = Immortal
+gameterm.ImmuneToLose.applied.description = You can't lose the game.
+gameterm.Imp = Imp
+gameterm.Imperfect = Imperfect
+gameterm.Imperial = Imperial
+gameterm.Indestructible = Indestructible
+gameterm.Indestructible.Description = Can't be destroyed or returned to hand.
+gameterm.Insect = Insect
+gameterm.Inspire = Inspire
+gameterm.Inspire.description = When this attacks, give a random creature in your hand <nobr>+1/+1</nobr>.
+gameterm.Item = Item
+gameterm.Keywords = Keywords
+gameterm.Keywords.Description = Breakthrough, Charge, Drain, Guard, Lethal, Rally, Regenerate, and Ward.
+gameterm.KeywordsItems = Keywords
+gameterm.KeywordsItems.Description = Breakthrough, Charge, Drain, Guard, Lethal, Rally, Regenerate, Mobilize, and Ward.
+gameterm.Khajiit = Khajiit
+gameterm.Kwama = Kwama
+gameterm.LastGasp = Last Gasp
+gameterm.LastGasp.Description = Bonus effect when destroyed.
+gameterm.Lethal = Lethal
+gameterm.Lethal.Description = Destroy any creature this damages.
+gameterm.Life = Life
+gameterm.Lurcher = Lurcher
+gameterm.Lycanthrope = Lycanthrope
+gameterm.Mammoth = Mammoth
+gameterm.Mantikora = Mantikora
+gameterm.Mind = Mind
+gameterm.Minotaur = Minotaur
+gameterm.Mudcrab = Mudcrab
+gameterm.Mummy = Mummy
+gameterm.Nereid = Nereid
+gameterm.Netch = Netch
+gameterm.Nord = Nord
+gameterm.Nymph = Nymph
+gameterm.Ogre = Ogre
+gameterm.OmniType = All Types
+gameterm.Ongoing = Ongoing
+gameterm.Orc = Orc
+gameterm.Pastry = Pastry
+gameterm.Pilfer = Pilfer
+gameterm.Pilfer.Description = Bonus effect when this damages the opponent.
+gameterm.Plot = Plot
+gameterm.Plot.description = Bonus effect if you have played another card this turn.
+gameterm.Plunder = Plunder.
+gameterm.Plunder.Description = Destroy a friendly rune.
+gameterm.Portal = Portal
+gameterm.Prophecy = Prophecy
+gameterm.Prophecy.Description = You may play this for free when drawn from rune loss.
+gameterm.Rally = Rally
+gameterm.Rally.description = When this attacks, give a random creature in your hand <nobr>+1/+1</nobr>.
+gameterm.Reachman = Reachman
+gameterm.Reanimated = Reanimated
+gameterm.Reanimated.description = Returned by the Reanimation Lane.
+gameterm.Redguard = Redguard
+gameterm.Regenerate = Regenerate
+gameterm.Regenerate.Description = Heals at the start of your turn.
+gameterm.Replace = Replace
+gameterm.Replace.Description = Remove a creature and summon another in its place.
+gameterm.Reptile = Reptile
+gameterm.Scalon = Scalon
+gameterm.Shackle = Shackle
+gameterm.Shackle.Description = A shackled creature misses its next attack.
+gameterm.ShearpointDragon.Description = Shearpoint Dragon's summon ability will give an additional <nobr>-1/-1</nobr>.
+gameterm.ShearpointDragon.Title = Fearsome Voice
+gameterm.Shout = Shout
+gameterm.Shout.description = When you play a Shout, all your other copies are upgraded.
+gameterm.SiegeWeapon = Siege Weapon
+gameterm.Silence = Silence
+gameterm.Silence.Applied = Silenced
+gameterm.Silence.Applied.Description = Items and abilities removed.
+gameterm.Silence.Description = Removes all items, abilities, and stat modifications.
+gameterm.Skeever = Skeever
+gameterm.Skeleton = Skeleton
+gameterm.Slaughterfish = Slaughterfish
+gameterm.Slaughterfish.Description = <nobr>1/1</nobr>, Gains <nobr>+2/+0</nobr> at the start of your turn.
+gameterm.Slay = Slay
+gameterm.Slay.Description = Bonus effect when this destroys another creature on your turn.
+gameterm.Slouchbear = Slouchbear
+gameterm.Spider = Spider
+gameterm.Spirit = Spirit
+gameterm.Spriggan = Spriggan
+gameterm.Summon = Summon
+gameterm.Summon.Description = Bonus effect when played.
+gameterm.SummonSick = Played this turn
+gameterm.SummonSick.Description = Creatures can't attack on the turn they enter play.
+gameterm.Support = Support
+gameterm.Trap = Trap
+gameterm.TreasureHunt = Treasure Hunt
+gameterm.TreasureHunt.Description = Draw each of the listed treasures to receive a one time bonus. Treasures can only be found on your turn.
+gameterm.Troll = Troll
+gameterm.Undead = Undead
+gameterm.Undead.description = Includes Mummy, Skeleton, Spirit, and Vampire.
+gameterm.Unique = Unique
+gameterm.Unique.Description = Limit one per deck.
+gameterm.Unsummon = Unsummon
+gameterm.Unsummon.Description = Return a card from play to its owner's hand.
+gameterm.Uses = Uses
+gameterm.Vampire = Vampire
+gameterm.Wamasu = Wamasu
+gameterm.Ward = Ward
+gameterm.Ward.Description = The first time this would take damage, prevent it.
+gameterm.Werewolf = Werewolf
+gameterm.WillOTheWisp = Will-o-the-Wisp
+gameterm.Wolf = Wolf
+gameterm.WoodElf = Wood Elf
+gameterm.Wounded = Wounded
+gameterm.Wounded.Description = A creature whose health has been lowered by damage or an effect.
+gameterm.Wraith = Wraith
+hydra.match.mulligan.warning.prompt = Time remaining: <color=#D70D0D>{0}</color>
+hydra.match.prompt.Prophecy = REACTION
+hydra.match.prompt.intro = {0}<br>vs.<br>{1}
+hydra.match.prompt.opponentGoesFirst = YOU GO SECOND
+hydra.match.prompt.youGoFirst = YOU GO FIRST
+hydra.match.prompt.yourTurn = YOUR TURN
+hydra.tutorial.failfeedback.CantAttackAgain = This creature can't attack again.
+hydra.tutorial.failfeedback.CantAttackOpponent = This creature can't attack your opponent.
+hydra.tutorial.failfeedback.CantAttackOtherLane = You can't attack across a lane barrier.
+hydra.tutorial.failfeedback.CantAttackSpecial = This creature can't attack right now.
+hydra.tutorial.failfeedback.MustAttackLydia = You must attack Lydia. She will get in your way.
+hydra.tutorial.failfeedback.campaignPVPFormat = For this game, you must use a 50-card deck.
+hydra.tutorial.failfeedback.cannotAttackCover = You can't attack a creature with cover.
+hydra.tutorial.failfeedback.cannotAttackImmune = That is immune to damage.
+hydra.tutorial.failfeedback.cannotAttackNew = Newly played creatures can't attack.
+hydra.tutorial.failfeedback.cannotAttackShackled = Shackled creatures can't attack.
+hydra.tutorial.failfeedback.cannotBeAttacked = This creature can't be attacked.
+hydra.tutorial.failfeedback.cannotPlay = That card can't be played right now.
+hydra.tutorial.failfeedback.invalidUnit = That is not a valid target.
+hydra.tutorial.failfeedback.mustAttackProtector = Guards must be attacked.
+hydra.tutorial.failfeedback.noStrength = Creatures with no power can't attack.
+hydra.tutorial.failfeedback.notEnoughPower = You don't have enough magicka.
+hydra.tutorial.failfeedback.oneActivateTurn = Cards can only be activated once per turn.
+hydra.tutorial.failfeedback.sametrapinplay = You already have that Trap ready to spring.
+isles.Lanes.Dementia.Description = At the start of each player's turn, if they have the creature with the highest power in this lane, deal 3 damage to their opponent.
+isles.Lanes.Dementia.Name = Dementia
+isles.Lanes.Madness.Description = Creatures here have “Pilfer: Transform into a random creature with cost 1 greater.”
+isles.Lanes.Madness.FullDescription = <size=28><b>Madness</b></size><br>Creatures here have “Pilfer: Transform into a random creature with cost 1 greater.”
+isles.Lanes.Madness.Name = Madness
+isles.Lanes.Mania.Description = At the start of each player's turn, if they have the creature with the highest health in this lane, they draw a card.
+isles.Lanes.Mania.Name = Mania
+isles.Lanes.Monastery.BuffDescription = +1/+1
+isles.Lanes.Monastery.BuffTitle = Vital Contemplation
+isles.Lanes.Order.BuffDescription = Power and health set equal to cost.
+isles.Lanes.Order.BuffTitle = Jyggalag's Stricture
+isles.Lanes.Order.Description = When a creature enters this lane, set its power and health equal to its cost.
+isles.Lanes.Order.FullDescription = <size=28><b>Order</b></size><br>When a creature enters this lane, set its power and health equal to its cost.
+isles.Lanes.Order.Name = Order
+landing.disconnectLoss.Body = You lost your last game due to a disconnect.
+landing.disconnectLoss.Title = DEFEAT
+match.WaitingForReconnect.opponent = Waiting for opponent to reconnect...
+match.connectionerror.message = Opponent was unable to join match. No win or loss recorded.
+match.connectionerror.title = Error
+match.failfeedback.deckisempty = Your deck is empty
+match.failfeedback.handisfull = Your hand is full
+match.failfeedback.opponentdeckisempty = Your opponent's deck is empty
+match.failfeedback.opponenthandisfull = Your opponent's hand is full
+match.loss.reason.Cheat = You know, most people cheat to WIN.
+match.loss.reason.Dead = Your defense has failed.
+match.loss.reason.DidntWin = Your opponent has defeated you.
+match.loss.reason.OutOfCards = You have no cards remaining in your deck.
+match.loss.reason.com.direwolfdigital.hydra.gameover.DrawText = Your game has ended in a draw.
+match.loss.reason.resigned = You have conceded the match.
+match.mulligan.waiting = Waiting for Opponent's Choice
+playmat.prompts.hurryUp = TIME IS RUNNING OUT!
+playmat.prompts.outoftime = OUT OF TIME
+playmat.servercrash.message = Your game ended due to an error.
+playmat.servercrash.title = ERROR
+playmat.surgepass.button.label = Pass
+playmat.timer.button.tooltip = Seconds Left: {0}
+social.friendchallenge.options.timer.text = Use Turn Timer in Friend Challenge Games
