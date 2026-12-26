@@ -196,7 +196,7 @@ These rules are used, but no official text, recording or client code states them
 
 - 104.3 A player loses the game in the following cases, unless the result is prevented. (Editorial introduction to the list of losing cases.)
 
-- 104.4d The protection from losing does not prevent Vivec’s controller from winning. It also does not prevent a direct win by the opponent under 104.2b. For Unite the Houses, one player who tested the pair and one who lost a game this way report this. For Jarl Balgruuf there are also one who tested it and one who lost. For Time is Running Out!, the reference wiki states this. There are no recordings. (Rests on players' reports, the reference wiki and a written puzzle solution. There are no recordings.)
+- 104.4d The protection from losing does not prevent Vivec’s controller from winning. It also does not prevent a direct win by the opponent under 104.2b. For Unite the Houses, one player who tested the pair and one who lost a game this way report this. For Jarl Balgruuf there is likewise one who tested it and one who lost. For Time is Running Out!, the reference wiki states this. There are no recordings. (Rests on players' reports, the reference wiki and a written puzzle solution. There are no recordings.)
 
 - 104.5 The conditions of cards that directly award a win are checked at the moment they specify. (Editorial generalisation from the winning cards.)
 

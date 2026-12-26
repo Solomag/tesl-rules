@@ -4,6 +4,18 @@ Date: 26.12.2026. Base: edition 0.99, copied as a separate edition.
 
 Edition 1.0 is the first edition published as a site. Its text is that of edition 0.99.
 
+## Corrections after publication (26.12.2026)
+
+Wording only; no rule changed its meaning.
+
+- 404.1a, justification: “current owner” now reads “current controller”, as in the rule.
+- 104.4d: grammar of the sentence about Jarl Balgruuf.
+- 301.2, justification: “No single text defines Summon.”
+- A-809: the card name is Leafwater Blessing.
+- A-710: source E530 is labelled Twitch, not Discord.
+- B-925: the sentence about the Betray replay is reworded without a double negative.
+- The rulebook was added in eight more client languages: de, es-ES, es-MX, fr, it, pl, pt-BR, tr.
+
 ## State
 
 - The project owner has not proofread this edition yet.
