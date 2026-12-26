@@ -101,3 +101,5 @@ footer p{max-width:80ch;margin:0}
  .chips a{padding:10px 13px}
 }
 @media(max-width:380px){.cards{grid-template-columns:1fr}}
+
+.langs{max-width:66ch;margin:10px 0 0;color:#c3d6d2;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}.langs a{color:#f0d9a0}
