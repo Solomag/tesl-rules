@@ -1,12 +1,27 @@
-# TESL Rulebook · edition 1.0
+# TESL Rulebook · edition 1.1
 
-Date: 26.12.2026. Base: edition 0.99, copied as a separate edition.
+Date: 28.12.2026. Base: edition 1.0.
 
-Edition 1.0 is the first edition published as a site. Its text is that of edition 0.99.
+Edition 1.1 adds explanations and new frames to edition 1.0. No rule, status mark or source changed its meaning.
 
-## Corrections after publication (26.12.2026)
+## What changed since 1.0
 
-Wording only; no rule changed its meaning.
+- The evidence document now opens each group of terms with a short lead that says what those rules do and whether they are editorial, so the register of sources is easier to read. 19 groups gained such a lead.
+- New card and glossary frames, read from the game client at a legible quality: 21 per language.
+- The open question on Betray and Therana (Appendix B) is restated in full — it now explains what each card does and why a recording is hard to read, instead of only naming the problem.
+- The edition number, in the rulebook, the evidence document and the list of open questions.
+
+## State
+
+- The project owner has not proofread this edition yet.
+- 22 questions of Appendix B are open.
+- 283 rules: 200 are proven, 82 are inferred, 1 is unknown (602.4b). 1120 register rows. The rules, their marks and their sources are the same as in 1.0.
+
+## Edition 1.0 (26.12.2026)
+
+Edition 1.0 was the first edition published as a site; its text was that of edition 0.99.
+
+Corrections after publication (wording only; no rule changed its meaning):
 
 - 404.1a, justification: “current owner” now reads “current controller”, as in the rule.
 - 104.4d: grammar of the sentence about Jarl Balgruuf.
@@ -15,19 +30,6 @@ Wording only; no rule changed its meaning.
 - A-710: source E530 is labelled Twitch, not Discord.
 - B-925: the sentence about the Betray replay is reworded without a double negative.
 - The rulebook was added in eight more client languages: de, es-ES, es-MX, fr, it, pl, pt-BR, tr.
-
-## State
-
-- The project owner has not proofread this edition yet.
-- 22 questions of Appendix B are open.
-- 283 rules: 200 are proven, 82 are inferred, 1 is unknown (602.4b). 1120 register rows.
-
-## What changed since 0.99
-
-- The edition number, in the rulebook, the evidence document and the list of open questions.
-- New notes on changes; those of 0.99 are kept in `src/docs` as `CHANGELOG_099`.
-
-The content of the rules, the status marks, the open questions and the sources are the same as in 0.99.
 
 ## What 0.99 changed since 0.9
 

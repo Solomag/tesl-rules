@@ -94,6 +94,10 @@ body{margin:0;background:var(--bg);color:var(--body);font:17px/1.66 var(--serif)
 .pagecol nav button,.pagecol nav input,.pagecol nav select{border:1px solid var(--line);background:var(--paper);
   color:var(--body);border-radius:7px;font-family:var(--sans)}
 .pagecol nav button.on,.pagecol nav button:hover{background:var(--wine);color:#f6ead1;border-color:var(--wine)}
+/* app controls outside the filter nav (the patch-tree toggle + dropdowns) */
+.pagecol button{border:1px solid var(--line);background:var(--paper);color:var(--body);border-radius:7px;font-family:var(--sans)}
+.pagecol button.on{background:var(--wine);color:#f6ead1;border-color:var(--wine)}
+.pagecol select{border:1px solid var(--line);background:var(--paper);color:var(--body);border-radius:7px;font-family:var(--sans)}
 
 .pagecol main h1{font:400 clamp(30px,4vw,44px)/1.15 var(--serif);color:var(--ink);margin:6px 0 14px}
 .pagecol h2{font:400 30px/1.2 var(--serif);color:var(--ink);border-bottom:0;padding:0;margin:40px 0 4px;position:relative}
@@ -116,13 +120,12 @@ body{margin:0;background:var(--bg);color:var(--body);font:17px/1.66 var(--serif)
 .pagecol details{border-bottom:1px solid var(--line2)}
 .pagecol :target.line,.pagecol :target>h3,.pagecol :target>summary{background:#f6e7c2}
 
-/* status line → coloured dot + label */
-.pagecol .st{color:var(--dim);border-left:0;padding-left:22px;margin:2px 0 12px 79px;font:14.5px/1.5 var(--sans);
-  position:relative}
-.pagecol .st::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;border-radius:50%;background:var(--faint)}
-.pagecol .st.proven::before{background:var(--st-p)}
-.pagecol .st.inferred::before{background:var(--st-i)}
-.pagecol .st.unknown::before{background:var(--st-u)}
+/* rule status: a coloured dot right at the rule number, plus the coloured label on the note */
+.pagecol .num .rdot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;background:var(--faint)}
+.pagecol .num .rdot.proven{background:var(--st-p)}
+.pagecol .num .rdot.inferred{background:var(--st-i)}
+.pagecol .num .rdot.unknown{background:var(--st-u)}
+.pagecol .st{color:var(--dim);border-left:0;margin:2px 0 12px 79px;font:14.5px/1.5 var(--sans)}
 .pagecol .st.inferred b{color:var(--st-i)}.pagecol .st.unknown b{color:var(--st-u)}.pagecol .st.proven b{color:var(--st-p)}
 
 /* glossary comparison blocks (from site_extra EXTRA_CSS, re-skinned) */
@@ -155,6 +158,13 @@ ul.dl a{display:flex;align-items:center;gap:10px;text-decoration:none;background
 ul.dl a:hover{border-color:var(--gold);border-left-color:var(--wine);box-shadow:3px 3px 0 #ece0c8}
 ul.dl .ext{margin-left:auto;font:700 11px/1 var(--sans);letter-spacing:.05em;color:var(--faint);
   border:1px solid var(--line);border-radius:4px;padding:3px 7px}
+
+/* client text pages (raw localization / notes shown in a scroll box) */
+.pagecol .client-lead{color:var(--dim);font:16px/1.55 var(--sans);max-width:74ch;margin:0 0 16px}
+.pagecol .client-lead a{color:var(--wine)}
+.pagecol pre.client{white-space:pre-wrap;word-break:break-word;font:13.5px/1.6 ui-monospace,Consolas,monospace;
+  background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px;color:var(--body);
+  box-shadow:3px 3px 0 #ece0c8}
 
 @media(max-width:900px){
   .app{grid-template-columns:1fr}
