@@ -108,7 +108,8 @@
         if (first && !block(lang).querySelector('.results').hidden) location.href = first.href;
       }
     });
-    block(lang).querySelector('.switch').addEventListener('click', function () { setLang(this.dataset.set, true); });
+    var sw = block(lang).querySelector('.switch');
+    if (sw) sw.addEventListener('click', function () { setLang(this.dataset.set, true); });
     block(lang).querySelectorAll('.tosearch').forEach(function (a) {
       a.addEventListener('click', function (ev) { ev.preventDefault(); window.scrollTo(0, 0); input.focus(); });
     });

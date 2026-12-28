@@ -1,6 +1,6 @@
 # The Elder Scrolls: Legends · Доказательства
 
-Приложение к Правилам игры · редакция 1.0. Здесь дословно собраны примечания и списки оснований, которые до редакции 0.28 стояли в своде, затем полный текст сокращённых вопросов и прежние формулировки изменённых правил. Слова «правило не меняется» и подобные относятся ко времени, когда писалось примечание. Нынешняя формулировка и пометка правила — в [своде](TESL_Rulebook.html), сами источники — в [реестре](TESL_sources.html).
+Приложение к Правилам игры · редакция 1.1. Здесь дословно собраны примечания и списки оснований, которые до редакции 0.28 стояли в своде, затем полный текст сокращённых вопросов и прежние формулировки изменённых правил. Слова «правило не меняется» и подобные относятся ко времени, когда писалось примечание. Нынешняя формулировка и пометка правила — в [своде](TESL_Rulebook.html), сами источники — в [реестре](TESL_sources.html).
 
 ## 1. Примечания и основания по правилам
 
@@ -20,9 +20,13 @@
 
 ### 101 · Применение правил
 
+Правила 101 говорят, как текст карты и общие правила взаимодействуют и как читаются условия способности. Это редакционные принципы; только 101.3, о порядке нескольких одновременных эффектов, опирается на разборы, собранные в разделе 604. Коды ниже — справочные страницы и заметки к патчам, где встречаются эти понятия.
+
 Основания · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [S01](https://www.reddit.com/r/elderscrollslegends/comments/dcvfhn/) · [D06](https://legends-decks.com/archives/29299) · [R03](https://store.steampowered.com/news/posts/?appids=364470&enddate=1496436364) · [A04](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [U14](https://en.uesp.net/wiki/Legends:Veteran) · [A01](https://legends-decks.com/archives/30443) · [B05](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [R05](https://bethesda.net/tr-TR/news/the-elder-scrolls-legends-2-10-patch-notes) · [DC02](https://discord.com/channels/186207370303504384/1455542404156231895/1455594640244867215) · [DC03](https://discord.com/channels/186207370303504384/1455542404156231895/1455627836143435816) · [B07](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-12-patch-notes)
 
 ### 102 · Игроки и контроль
+
+Правила 102 определяют активного игрока, кто управляет картой в игре и что значат «ты» и «твой» в её тексте. Это редакционные определения, на которые опирается остальной свод; смена контроля разобрана в 404. Коды ниже — справочные страницы, где встречаются эти понятия.
 
 Основания · [U19](https://en.uesp.net/wiki/Legends:Steal) · [U20](https://en.uesp.net/wiki/Legends:Unsummon) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [B07](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-12-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise)
 
@@ -324,6 +328,8 @@ Solo_mag, давний игрок оригинального клиента, 25.
 
 ### 200 · Название и экземпляр карты
 
+Эти два правила отделяют название карты от конкретного экземпляра, чтобы усиления и урон одного экземпляра не переносились на другую карту с тем же названием. Оба редакционные; коды ниже — справочные и официальные страницы о сборке колоды и призыве.
+
 Основания · [B02](https://bethesda.net/zh-TW/news/introduction-to-deck-building) · [B03](https://bethesda.net/zh-CN/news/announcing-the-elder-scrolls-legends-houses-of-morrowind) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [Y23](https://www.reddit.com/r/elderscrollslegends/comments/bpp3re/) · [Y40](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-12-patch-notes) · [Y29](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [X06](https://tesl-decks.com/en/cards/dark-rebirth-ef) · [Y02](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-8-patch-notes)
 
 ### 201 · Состав колоды
@@ -366,6 +372,8 @@ Solo_mag, давний игрок оригинального клиента, 25.
 
 ### 300 · Общие положения
 
+Эти правила вводят четыре типа карт и то, что тип карты и её атрибуты проверяются отдельно. 300.1 следует из клиента и справочных страниц; 300.2 — редакционный принцип. Коды ниже — эти страницы и заметки к патчам, где названы типы.
+
 Основания · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [S01](https://www.reddit.com/r/elderscrollslegends/comments/dcvfhn/)
 
 ### 301 · Существа · Creature
@@ -379,6 +387,8 @@ Solo_mag, давний игрок оригинального клиента, 25.
 Основания · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U05](https://en.uesp.net/wiki/Legends:Lanes) · [A03](https://legends-decks.com/archives/31059) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [S01](https://www.reddit.com/r/elderscrollslegends/comments/dcvfhn/) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U24](https://en.uesp.net/wiki/Legends:Shackle) · [E34](TESL_client_strings.txt) · [E443](https://web.archive.org/web/20170709135510id_/https://legends.bethesda.net/articles/game-update-164-patch-notes?locale=en) · [E514](https://web.archive.org/web/20201109032933id_/https://bethesda.net/community/topic/137621/game-update-68-patch-notes)
 
 ### 302 · Действия · Action
+
+Эти правила говорят, что происходит при розыгрыше действия и что розыгрыш и выполнение его эффекта могут вызывать разные способности (см. 602–604). Оба следуют из поведения клиента и заметок к патчам, где розыгрыш и его эффект различают.
 
 Основания · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [R03](https://store.steampowered.com/news/posts/?appids=364470&enddate=1496436364) · [A04](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [U14](https://en.uesp.net/wiki/Legends:Veteran) · [A01](https://legends-decks.com/archives/30443) · [B05](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [R05](https://bethesda.net/tr-TR/news/the-elder-scrolls-legends-2-10-patch-notes) · [DC02](https://discord.com/channels/186207370303504384/1455542404156231895/1455594640244867215) · [DC03](https://discord.com/channels/186207370303504384/1455542404156231895/1455627836143435816) · [A09](https://www.reddit.com/r/elderscrollslegends/comments/h8uqkj/) · [BT01](https://bethesda.net/en-EU/news/announcing-the-elder-scrolls-legends-houses-of-morrowind) · [BT03](https://bethesda.net/zh-CN/news/the-elder-scrolls-legends-houses-of-morrowind-available-now) · [X08](https://www.elderscrollsportal.de/almanach/Legends%3APilzturm_%28R%C3%A4tsel%29) · [BT08](https://legends-decks.com/archives/30286) · [BT09](https://tesl-decks.com/en/cards?role=draw.discard) · [BT04](https://tesl-decks.com/en/cards/therana-qt) · [BT05](https://tesl-decks.com/en/cards/mushroom-tower-li) · [J06](https://tesl-decks.com/en/cards?role=synergies.action) · [V41](https://www.youtube.com/watch?v=RWANI6F6j1o&t=446s) · [V42](https://www.youtube.com/watch?v=bUS9eC_QnIs&t=1025s)
 
@@ -414,9 +424,13 @@ Solo_mag, давний игрок оригинального клиента, 25.
 
 ### 400 · Зоны
 
+Эти правила вводят, что колода, рука, поле и сброс — разные зоны и что указание зоны исключает карту в другой зоне. Редакционные определения, на которых строятся правила зон. Коды ниже — справочные страницы, где описаны зоны.
+
 Основания · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U19](https://en.uesp.net/wiki/Legends:Steal) · [U20](https://en.uesp.net/wiki/Legends:Unsummon) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U18](https://en.uesp.net/wiki/Legends:Consume)
 
 ### 401 · Колода, рука и сброс
+
+Эти правила описывают колоду, руку и сброс и обычный добор; особые случаи — в 203, 700 и 701. Редакционные; коды ниже — справочные страницы о доборе, сбросе и краже.
 
 Основания · [U19](https://en.uesp.net/wiki/Legends:Steal) · [U20](https://en.uesp.net/wiki/Legends:Unsummon) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U18](https://en.uesp.net/wiki/Legends:Consume) · [D06](https://legends-decks.com/archives/29299) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [F01](https://legends-decks.com/archives/1310) · [F02](https://www.reddit.com/r/elderscrollslegends/comments/p7m4id/) · [B13](https://bethesda.net/en-AU/news/the-elder-scrolls-legends-2-6-patch-notes) · [X11](https://legends-decks.com/archives/29387) · [V19](https://www.youtube.com/watch?v=sp78wjXtdGY&t=31s) · [X12](https://www.reddit.com/r/elderscrollslegends/comments/151e1g7/) · [X02](https://tesl-decks.com/en/cards/chanter-of-akatosh-cU) · [Y10](https://tesl-decks.com/en/cards?role=synergies.creature-types) · [Y12](https://tesl-decks.com/en/cards/conjuration-tutor-dw) · [Y11](https://tesl-decks.com/en/cards/alfiq-conjurer-vD)
 
@@ -466,6 +480,8 @@ Solo_mag, давний игрок оригинального клиента, 25.
 
 ### 403 · Карты в игре
 
+Эти правила говорят, как считать карты игрока в игре и что предмет даёт существу атрибут, не считаясь ещё одним существом. Редакционные, по тому, как считает клиент. Коды ниже — использованные справочные страницы.
+
 Основания · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [PZS17](https://www.elderscrollsportal.de/almanach/Legends%3AMobilisieren_f%C3%BCr_den_Krieg) · [W01](https://tesl-decks.com/en/cards/unite-the-houses-rh) · [W09](https://tesl-decks.com/en/cards/heavy-battleaxe-hX) · [W10](https://www.reddit.com/r/elderscrollslegends/comments/gc3zba/)
 
 ### 404 · Смена контроля и кража
@@ -501,6 +517,8 @@ Solo_mag, давний игрок оригинального клиента, 25.
 Основания · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [B01](https://bethesda.net/ja-JP/news/january-dev-update-who-goes-first) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [B11](https://legends-decks.com/archives/30659) · [U10](https://en.uesp.net/wiki/Legends:Regenerate) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [U09](https://en.uesp.net/wiki/Legends:Heal) · [U08](https://en.uesp.net/wiki/Legends:Silence) · [W02](https://tesl-decks.com/en/cards/jarl-balgruuf-jd) · [E26](https://steamcommunity.com/app/364470/discussions/0/1734340257884329220/) · [E223](https://discord.com/channels/186207370303504384/186207370303504384/1113366415441940541) · [E224](https://discord.com/channels/186207370303504384/186207370303504384/1010412772024123412) · [E508](https://web.archive.org/web/20170204034628id_/https://bethesda.net/community/topic/22977/game-update-1-61-patch-notes)
 
 ### 501 · Действия активного игрока
+
+Эти правила перечисляют, что активный игрок может делать в свой ход, в любом выбранном порядке, и что ход можно завершить, оставив атаки, карты или магию. Редакционное описание хода, согласное с клиентом и справочными страницами ниже.
 
 Основания · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [U24](https://en.uesp.net/wiki/Legends:Shackle) · [D06](https://legends-decks.com/archives/29299) · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips)
 

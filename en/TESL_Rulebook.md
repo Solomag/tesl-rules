@@ -1,6 +1,6 @@
 # The Elder Scrolls: Legends · Game Rules
 
-Original game · edition 1.0 · unofficial reconstruction. References of the form 104.4d lead to rules. The designations A-105 and B-911 lead to an analysis and an open question. Examples and notes clarify the limits of the rules.
+Original game · edition 1.1 · unofficial reconstruction. References of the form 104.4d lead to rules. The designations A-105 and B-911 lead to an analysis and an open question. Examples and notes clarify the limits of the rules.
 
 About this edition. English is the master text of the project: every change is made in the English text first, and the Russian edition follows it line for line. Rule numbers, analysis and question numbers and source IDs are the same in both. Appendix references are written with Latin letters here: A-105 is «А-105» and B-911 is «Б-911» of the Russian text. Dates are written day.month.year. Card names and keywords follow the English client. The index of terms is sorted alphabetically, so its order differs from the Russian index.
 

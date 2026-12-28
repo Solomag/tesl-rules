@@ -1,6 +1,6 @@
 # The Elder Scrolls: Legends · Evidence
 
-Companion of the Game Rules · edition 1.0. Here are, word for word, the notes and the source lists that stood in the rulebook up to edition 0.28, then the full text of the shortened questions and the earlier wording of changed rules. “The rule is not changed” and similar remarks speak of the time when the note was written. The present wording and status of a rule are in the [rulebook](TESL_Rulebook.html), the sources themselves in the [register](TESL_sources.html).
+Companion of the Game Rules · edition 1.1. Here are, word for word, the notes and the source lists that stood in the rulebook up to edition 0.28, then the full text of the shortened questions and the earlier wording of changed rules. “The rule is not changed” and similar remarks speak of the time when the note was written. The present wording and status of a rule are in the [rulebook](TESL_Rulebook.html), the sources themselves in the [register](TESL_sources.html).
 
 ## 1. Notes and sources by rule
 
@@ -20,9 +20,13 @@ Sources · [B02](https://bethesda.net/zh-TW/news/introduction-to-deck-building) 
 
 ### 101 · Application of the rules
 
+The rules of 101 say how a card’s text and the general rules interact and how an ability’s conditions are read. They are editorial principles; only 101.3, on the order of several effects at once, rests on the clarifications collected in section 604. The identifiers below are the reference pages and patch notes where these terms are used.
+
 Sources · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [S01](https://www.reddit.com/r/elderscrollslegends/comments/dcvfhn/) · [D06](https://legends-decks.com/archives/29299) · [R03](https://store.steampowered.com/news/posts/?appids=364470&enddate=1496436364) · [A04](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [U14](https://en.uesp.net/wiki/Legends:Veteran) · [A01](https://legends-decks.com/archives/30443) · [B05](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [R05](https://bethesda.net/tr-TR/news/the-elder-scrolls-legends-2-10-patch-notes) · [DC02](https://discord.com/channels/186207370303504384/1455542404156231895/1455594640244867215) · [DC03](https://discord.com/channels/186207370303504384/1455542404156231895/1455627836143435816) · [B07](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-12-patch-notes)
 
 ### 102 · Players and control
+
+The rules of 102 define the active player, who controls a card in play and what “you” and “your” mean on it. They are editorial definitions that the rest of the rulebook relies on; a change of control is detailed in 404. The identifiers below are the reference pages that use these terms.
 
 Sources · [U19](https://en.uesp.net/wiki/Legends:Steal) · [U20](https://en.uesp.net/wiki/Legends:Unsummon) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [B07](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-12-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise)
 
@@ -324,6 +328,8 @@ Sources · [E57](https://en.uesp.net/wiki/Legends:Versus_Arena) · [E58](https:/
 
 ### 200 · Card name and card instance
 
+These two rules separate a card’s name from a particular instance, so that buffs and damage on one instance are not carried to another card with the same name. Both are editorial; the identifiers below are the reference and official pages on deck-building and summoning.
+
 Sources · [B02](https://bethesda.net/zh-TW/news/introduction-to-deck-building) · [B03](https://bethesda.net/zh-CN/news/announcing-the-elder-scrolls-legends-houses-of-morrowind) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [Y23](https://www.reddit.com/r/elderscrollslegends/comments/bpp3re/) · [Y40](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-12-patch-notes) · [Y29](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [X06](https://tesl-decks.com/en/cards/dark-rebirth-ef) · [Y02](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-8-patch-notes)
 
 ### 201 · Deck composition
@@ -366,6 +372,8 @@ Sources · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [F01](https:/
 
 ### 300 · General provisions
 
+These establish the four card types and that a card’s type and its attributes are checked separately. 300.1 follows from the client and the reference pages; 300.2 is an editorial principle. The identifiers below are those pages and the patch notes that name the types.
+
 Sources · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [S01](https://www.reddit.com/r/elderscrollslegends/comments/dcvfhn/)
 
 ### 301 · Creatures · Creature
@@ -379,6 +387,8 @@ Since patch 68 “Creatures can now have multiple creature types.” (E514).
 Sources · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U05](https://en.uesp.net/wiki/Legends:Lanes) · [A03](https://legends-decks.com/archives/31059) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [S01](https://www.reddit.com/r/elderscrollslegends/comments/dcvfhn/) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U24](https://en.uesp.net/wiki/Legends:Shackle) · [E34](TESL_client_strings.txt) · [E443](https://web.archive.org/web/20170709135510id_/https://legends.bethesda.net/articles/game-update-164-patch-notes?locale=en) · [E514](https://web.archive.org/web/20201109032933id_/https://bethesda.net/community/topic/137621/game-update-68-patch-notes)
 
 ### 302 · Actions · Action
+
+These say what happens when an action is played and that playing it and resolving its effect can trigger different abilities (see 602–604). Both follow from the client’s own behaviour and from patch notes that treat a play and its effect separately.
 
 Sources · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [R03](https://store.steampowered.com/news/posts/?appids=364470&enddate=1496436364) · [A04](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [U14](https://en.uesp.net/wiki/Legends:Veteran) · [A01](https://legends-decks.com/archives/30443) · [B05](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-4-patch-notes) · [R05](https://bethesda.net/tr-TR/news/the-elder-scrolls-legends-2-10-patch-notes) · [DC02](https://discord.com/channels/186207370303504384/1455542404156231895/1455594640244867215) · [DC03](https://discord.com/channels/186207370303504384/1455542404156231895/1455627836143435816) · [A09](https://www.reddit.com/r/elderscrollslegends/comments/h8uqkj/) · [BT01](https://bethesda.net/en-EU/news/announcing-the-elder-scrolls-legends-houses-of-morrowind) · [BT03](https://bethesda.net/zh-CN/news/the-elder-scrolls-legends-houses-of-morrowind-available-now) · [X08](https://www.elderscrollsportal.de/almanach/Legends%3APilzturm_%28R%C3%A4tsel%29) · [BT08](https://legends-decks.com/archives/30286) · [BT09](https://tesl-decks.com/en/cards?role=draw.discard) · [BT04](https://tesl-decks.com/en/cards/therana-qt) · [BT05](https://tesl-decks.com/en/cards/mushroom-tower-li) · [J06](https://tesl-decks.com/en/cards?role=synergies.action) · [V41](https://www.youtube.com/watch?v=RWANI6F6j1o&t=446s) · [V42](https://www.youtube.com/watch?v=bUS9eC_QnIs&t=1025s)
 
@@ -414,9 +424,13 @@ Sources · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://e
 
 ### 400 · Zones
 
+These establish that the deck, hand, board and discard pile are distinct zones and that naming a zone excludes a card that is elsewhere. Editorial definitions that the zone rules build on. The identifiers below are the reference pages where the zones are described.
+
 Sources · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U19](https://en.uesp.net/wiki/Legends:Steal) · [U20](https://en.uesp.net/wiki/Legends:Unsummon) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U18](https://en.uesp.net/wiki/Legends:Consume)
 
 ### 401 · Deck, hand and discard pile
+
+These describe the deck, the hand and the discard pile and a normal draw; the special cases are in 203, 700 and 701. Editorial; the identifiers below are the reference pages on drawing, discarding and stealing.
 
 Sources · [U19](https://en.uesp.net/wiki/Legends:Steal) · [U20](https://en.uesp.net/wiki/Legends:Unsummon) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U18](https://en.uesp.net/wiki/Legends:Consume) · [D06](https://legends-decks.com/archives/29299) · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [F01](https://legends-decks.com/archives/1310) · [F02](https://www.reddit.com/r/elderscrollslegends/comments/p7m4id/) · [B13](https://bethesda.net/en-AU/news/the-elder-scrolls-legends-2-6-patch-notes) · [X11](https://legends-decks.com/archives/29387) · [V19](https://www.youtube.com/watch?v=sp78wjXtdGY&t=31s) · [X12](https://www.reddit.com/r/elderscrollslegends/comments/151e1g7/) · [X02](https://tesl-decks.com/en/cards/chanter-of-akatosh-cU) · [Y10](https://tesl-decks.com/en/cards?role=synergies.creature-types) · [Y12](https://tesl-decks.com/en/cards/conjuration-tutor-dw) · [Y11](https://tesl-decks.com/en/cards/alfiq-conjurer-vD)
 
@@ -466,6 +480,8 @@ Sources · [U05](https://en.uesp.net/wiki/Legends:Lanes) · [U06](https://en.ues
 
 ### 403 · Cards in play
 
+These say how to count a player’s cards in play and that an item gives its creature an attribute without counting as another creature. Editorial, drawn from how the client counts. The identifiers below are the reference pages used.
+
 Sources · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [D06](https://legends-decks.com/archives/29299) · [U16](https://en.uesp.net/wiki/Legends:Expertise) · [PZS17](https://www.elderscrollsportal.de/almanach/Legends%3AMobilisieren_f%C3%BCr_den_Krieg) · [W01](https://tesl-decks.com/en/cards/unite-the-houses-rh) · [W09](https://tesl-decks.com/en/cards/heavy-battleaxe-hX) · [W10](https://www.reddit.com/r/elderscrollslegends/comments/gc3zba/)
 
 ### 404 · Change of control and steal
@@ -501,6 +517,8 @@ For a time client 2.0 seems to have had another order. On 27.09.2018 a player wr
 Sources · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [B01](https://bethesda.net/ja-JP/news/january-dev-update-who-goes-first) · [B06](https://bethesda.net/en-US/news/the-elder-scrolls-legends-2-7-patch-notes) · [B11](https://legends-decks.com/archives/30659) · [U10](https://en.uesp.net/wiki/Legends:Regenerate) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips) · [U09](https://en.uesp.net/wiki/Legends:Heal) · [U08](https://en.uesp.net/wiki/Legends:Silence) · [W02](https://tesl-decks.com/en/cards/jarl-balgruuf-jd) · [E26](https://steamcommunity.com/app/364470/discussions/0/1734340257884329220/) · [E223](https://discord.com/channels/186207370303504384/186207370303504384/1113366415441940541) · [E224](https://discord.com/channels/186207370303504384/186207370303504384/1010412772024123412) · [E508](https://web.archive.org/web/20170204034628id_/https://bethesda.net/community/topic/22977/game-update-1-61-patch-notes)
 
 ### 501 · Actions of the active player
+
+These list what the active player may do on their turn, in any order they choose, and that a turn may be ended with attacks, cards or magicka still available. An editorial description of the turn, consistent with the client and the reference pages below.
 
 Sources · [U02](https://en.uesp.net/wiki/Legends:Getting_Started) · [U04](https://en.uesp.net/wiki/Legends:Creatures) · [U12](https://en.uesp.net/wiki/Legends:Beast_Form) · [U24](https://en.uesp.net/wiki/Legends:Shackle) · [D06](https://legends-decks.com/archives/29299) · [U03](https://en.uesp.net/wiki/Legends:Card_Types) · [U06](https://en.uesp.net/wiki/Legends:Loading_Tips)
 

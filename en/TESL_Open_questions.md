@@ -1,6 +1,6 @@
 # The Elder Scrolls: Legends · Open questions
 
-Companion of the Game Rules · edition 1.0. One list of everything that is not settled. Rules are in the [rulebook](TESL_Rulebook.html), quotations in the [evidence document](TESL_Evidence.html).
+Companion of the Game Rules · edition 1.1. One list of everything that is not settled. Rules are in the [rulebook](TESL_Rulebook.html), quotations in the [evidence document](TESL_Evidence.html).
 
 Of 283 rules, 200 are proven, 82 are inferred and 1 is unknown. 22 questions of Appendix B are open, 5 were answered in edition 0.29, 1 was merged.
 
@@ -8,7 +8,7 @@ Of 283 rules, 200 are proven, 82 are inferred and 1 is unknown. 22 questions of 
 
 ### B-612 · Betray and the availability of the action itself
 
-A player reports that with Betray the offer of a sacrifice can remain although the repeat no longer takes place, because the action was taken from the discard pile in between. For Therana the two parts, copies and second play, have not been seen separately.
+Betray lets a player sacrifice one of their own creatures to play the action a second time (803.1). A player reports a case where the game still offered the sacrifice even though the second play did not follow, because the action had already left the discard pile in between. Therana, which puts copies of a played action into the deck, makes this hard to read: to tell what happened you must check separately whether the copies from the first play were added and whether a real second play took place, since otherwise the absence of new copies after the sacrifice has several explanations.
 
 > Needed: A recording where the action leaves the discard pile between the first play and the repeat, with the deck counter visible.
 

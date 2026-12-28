@@ -1,0 +1,164 @@
+/* Site shell + theme. Loaded on every page AFTER the page's own <style>,
+   so equal-specificity rules here re-skin the pre-built content pages. */
+:root{
+  --bg:#f3ecdd; --paper:#faf5ea; --side:#efe6d2; --line:#ddcfb3; --line2:#e7dcc4;
+  --ink:#271f16; --body:#3a2f22; --dim:#6a5a44; --faint:#95836a;
+  --wine:#7d2b2b; --wine2:#9a3a34; --gold:#a9802f; --gold2:#c79a3e;
+  --st-p:#5f7d4e; --st-i:#b8862f; --st-u:#a3352b;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --top:58px; --aside:288px;
+}
+html{-webkit-text-size-adjust:100%;overflow-wrap:break-word}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.66 var(--serif);
+  background-image:radial-gradient(1100px 620px at 94% -8%,rgba(169,128,47,.09),transparent)}
+
+/* ---- top bar ---- */
+.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:16px;height:var(--top);
+  background:#efe6d2;border-bottom:2px solid var(--gold);box-shadow:0 1px 0 var(--line);
+  padding:0 20px;font-family:var(--sans)}
+.topbar .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.topbar .brand .mk{width:30px;height:30px;border-radius:8px;background:var(--wine);color:#f6ead1;
+  display:grid;place-items:center;font:800 15px/1 var(--serif)}
+.topbar .brand .bt{display:flex;flex-direction:column;gap:1px}
+.topbar .brand b{font:700 16px/1.1 var(--serif);letter-spacing:.01em;color:var(--ink)}
+.topbar .brand .sub{font:400 11px/1 var(--sans);color:var(--faint);letter-spacing:.03em}
+.topbar .sb{margin-left:auto;display:flex;align-items:center;gap:7px;color:var(--faint);text-decoration:none;
+  background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:9px 13px 9px 11px;font-size:14px}
+.topbar .sb:hover{border-color:var(--gold);color:var(--dim)}
+.topbar .sb svg{flex:none}
+.topbar details.menu{position:relative}
+.topbar details.menu>summary{list-style:none;cursor:pointer;color:var(--dim);border:1px solid var(--line);
+  background:var(--paper);border-radius:8px;padding:9px 12px;font-size:13px;display:flex;align-items:center;gap:6px}
+.topbar details.menu>summary::-webkit-details-marker{display:none}
+.topbar details.menu>summary::after{content:"\25be";font-size:10px;opacity:.7}
+.topbar details.menu>summary:hover{border-color:var(--gold)}
+.topbar details[open]>summary{border-color:var(--gold);color:var(--ink)}
+.topbar .pop{position:absolute;top:calc(100% + 6px);right:0;min-width:200px;background:var(--paper);
+  border:1px solid var(--line);border-radius:9px;box-shadow:0 14px 30px rgba(60,40,20,.18);padding:6px;
+  z-index:50;display:flex;flex-direction:column}
+.topbar .pop a{padding:8px 11px;border-radius:6px;color:var(--body);text-decoration:none;font-size:14px}
+.topbar .pop a:hover{background:#ece0c8}
+.topbar .pop a.cur{background:#ece0c8;color:var(--wine);font-weight:600}
+.topbar .menu.nav-m{display:none}
+
+/* ---- layout ---- */
+.app{display:grid;grid-template-columns:var(--aside) minmax(0,1fr);max-width:1340px;margin:0 auto}
+.sidebar{position:sticky;top:var(--top);height:calc(100vh - var(--top));overflow:auto;
+  background:var(--side);border-right:1px solid var(--line);padding:16px 10px 60px;
+  scrollbar-width:thin;scrollbar-color:#cdbf9f transparent;font-family:var(--sans)}
+.sidebar::-webkit-scrollbar{width:8px}.sidebar::-webkit-scrollbar-thumb{background:#cdbf9f;border-radius:8px}
+.pagecol{min-width:0}
+
+/* nav tree (shared by sidebar + mobile menu) */
+.nav .navtitle{font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);padding:12px 14px 5px}
+.nav a,.nav summary,.nav .sub a{overflow-wrap:normal;word-break:normal}
+.nav a{display:flex;gap:10px;align-items:baseline;padding:7px 14px;border-radius:7px;text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:400}
+.nav .chlink{font-weight:400}
+.nav a:hover{background:#e6d9bf}
+.nav a .no{font:700 12px/1 var(--serif);color:var(--gold);min-width:16px;flex:none}
+.nav a.cur{color:var(--wine);background:#ecdfc6;box-shadow:inset 3px 0 var(--wine)}
+.nav details{margin:0}
+.nav details>summary{list-style:none;cursor:pointer;display:flex;gap:10px;align-items:baseline;padding:7px 14px;border-radius:7px;color:var(--ink);font-size:15.5px}
+.nav details>summary::-webkit-details-marker{display:none}
+.nav details>summary .no{font:700 12px/1 var(--serif);color:var(--gold);min-width:16px;flex:none}
+.nav details>summary::after{content:"\25be";margin-left:auto;font-size:10px;color:var(--faint);opacity:.8;transform:rotate(-90deg);transition:.12s}
+.nav details[open]>summary::after{transform:none}
+.nav details>summary:hover{background:#e6d9bf}
+.nav .sub{list-style:none;margin:1px 0 6px;padding:0}
+.nav .sub a{padding:5px 14px 5px 40px;color:var(--dim);font-size:14px}
+.nav .sub a .s{color:var(--faint);font-variant-numeric:tabular-nums;min-width:34px;flex:none}
+.nav .sub a:hover{color:var(--ink)}
+
+@media print{.topbar,.sidebar{display:none}}
+
+/* ======================================================================
+   Overrides for the pre-built content pages (rulebook, evidence, sources,
+   open questions, patch tree). These selectors match the pages' own CSS;
+   because this file loads afterwards, equal-specificity rules win.
+   ====================================================================== */
+.pagecol header{background:transparent;color:var(--ink);border-bottom:1px solid var(--line)}
+.pagecol header>div{max-width:none;margin:0;padding:30px clamp(22px,5vw,70px) 24px}
+.pagecol header small,.pagecol header small.k{color:var(--gold);letter-spacing:.14em;font:700 12px/1.4 var(--sans)}
+.pagecol header h1{font:400 clamp(34px,5vw,50px)/1.1 var(--serif);color:var(--ink);margin:6px 0 10px}
+.pagecol header p{color:var(--dim);font:16px/1.55 var(--sans);max-width:74ch}
+.pagecol header p a,.pagecol header p a.xr{color:var(--wine)}
+
+/* page content column width */
+.pagecol main{max-width:none;margin:0;padding:26px clamp(22px,5vw,70px) 100px}
+.pagecol>main,.pagecol .guide{min-width:0}
+
+/* the page's own filter nav (Rules/Index/… + search) */
+.pagecol nav{background:var(--paper);border-bottom:1px solid var(--line);top:var(--top)}
+.pagecol nav>div{max-width:none;margin:0;padding:11px clamp(22px,5vw,70px)}
+.pagecol nav button,.pagecol nav input,.pagecol nav select{border:1px solid var(--line);background:var(--paper);
+  color:var(--body);border-radius:7px;font-family:var(--sans)}
+.pagecol nav button.on,.pagecol nav button:hover{background:var(--wine);color:#f6ead1;border-color:var(--wine)}
+
+.pagecol main h1{font:400 clamp(30px,4vw,44px)/1.15 var(--serif);color:var(--ink);margin:6px 0 14px}
+.pagecol h2{font:400 30px/1.2 var(--serif);color:var(--ink);border-bottom:0;padding:0;margin:40px 0 4px;position:relative}
+.pagecol h2::after{content:"";display:block;width:54px;height:2px;background:var(--gold);margin-top:8px}
+.pagecol h3{font:400 23px/1.25 var(--serif);color:var(--ink);margin:26px 0 10px}
+.pagecol h4{font:700 12px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.pagecol a{color:var(--wine);text-underline-offset:3px}
+.pagecol a:hover{color:var(--wine2)}
+.pagecol .num,.pagecol .no{color:var(--wine);font-family:var(--sans)}
+.pagecol .idx a{background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.pagecol .idx a:hover{background:#f1ead9;border-color:var(--gold)}
+
+.pagecol article{border:1px solid var(--line);background:var(--paper);border-radius:11px;padding:16px 18px;
+  box-shadow:3px 3px 0 #ece0c8}
+.pagecol article:target{box-shadow:0 0 0 2px var(--gold),3px 3px 0 #ece0c8}
+.pagecol aside{border-left:3px solid var(--gold);background:var(--paper);border-radius:0 7px 7px 0}
+.pagecol aside.limit{border-color:var(--wine)}
+.pagecol figure img{border:1px solid var(--line)}
+.pagecol figcaption{color:var(--dim);font-family:var(--sans)}
+.pagecol details{border-bottom:1px solid var(--line2)}
+.pagecol :target.line,.pagecol :target>h3,.pagecol :target>summary{background:#f6e7c2}
+
+/* status line → coloured dot + label */
+.pagecol .st{color:var(--dim);border-left:0;padding-left:22px;margin:2px 0 12px 79px;font:14.5px/1.5 var(--sans);
+  position:relative}
+.pagecol .st::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;border-radius:50%;background:var(--faint)}
+.pagecol .st.proven::before{background:var(--st-p)}
+.pagecol .st.inferred::before{background:var(--st-i)}
+.pagecol .st.unknown::before{background:var(--st-u)}
+.pagecol .st.inferred b{color:var(--st-i)}.pagecol .st.unknown b{color:var(--st-u)}.pagecol .st.proven b{color:var(--st-p)}
+
+/* glossary comparison blocks (from site_extra EXTRA_CSS, re-skinned) */
+.pagecol .og{border-left:3px solid var(--gold);background:var(--paper)}
+.pagecol .og.none{border-left-color:var(--line)}
+.pagecol .ogv.same{background:#e7f0df;color:var(--st-p)}
+.pagecol .ogv.more{background:#f6edd4;color:var(--gold)}
+.pagecol .ogv.diff{background:#f4e3df;color:var(--wine)}
+a.xr{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:var(--gold);text-underline-offset:3px}
+a.xr:hover{color:var(--wine);text-decoration-style:solid}
+
+/* glossary comparison page specifics */
+.pagecol small.k{letter-spacing:.14em;color:var(--gold);font:700 12px/1.4 var(--sans);text-transform:uppercase}
+.pagecol .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pagecol .two p,.pagecol .two blockquote{margin:0;font-size:.95em}
+.pagecol .two blockquote{font-style:italic}
+.pagecol .note{margin:10px 0 0;font-size:.95em;border-top:1px dashed var(--line);padding-top:8px;color:var(--dim)}
+.pagecol .more{margin:6px 0 0;font:14px var(--sans)}
+.pagecol .jump{font-size:.95em}.pagecol .jump a{white-space:nowrap}
+.pagecol figure{margin:18px 0}
+.pagecol .og-intro{color:var(--dim);font-size:.95em}
+@media(max-width:670px){.pagecol .two{grid-template-columns:1fr}}
+
+/* downloads page */
+.dl-lead{color:var(--dim);font:16px/1.5 var(--sans);max-width:62ch;margin:0 0 10px}
+ul.dl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+ul.dl li{margin:0}
+ul.dl a{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--paper);color:var(--wine);
+  border:1px solid var(--line);border-left:3px solid var(--line);padding:13px 15px;border-radius:9px;font:16px/1.3 var(--sans)}
+ul.dl a:hover{border-color:var(--gold);border-left-color:var(--wine);box-shadow:3px 3px 0 #ece0c8}
+ul.dl .ext{margin-left:auto;font:700 11px/1 var(--sans);letter-spacing:.05em;color:var(--faint);
+  border:1px solid var(--line);border-radius:4px;padding:3px 7px}
+
+@media(max-width:900px){
+  .app{grid-template-columns:1fr}
+  .sidebar{display:none}
+  .topbar .menu.nav-m{display:block}
+  .topbar .brand span{display:none}
+}
